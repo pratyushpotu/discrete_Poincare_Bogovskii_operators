@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below and, if appropriate, the software itself."
+title: "Python code for \"Discrete Poincaré and Bogovskiĭ operators on cochains and Whitney forms\""
+type: software
+authors:
+  - family-names: "Guzmán"
+    given-names: "Johnny"
+  - family-names: "Hirani"
+    given-names: "Anil N."
+  - family-names: "Liu"
+    given-names: "Bingyan"
+  - family-names: "Potu"
+    given-names: "Pratyush"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/pratyushpotu/discrete_Poincare_Bogovskii_operators"
+keywords:
+  - discrete Poincaré operator
+  - Bogovskii operator
+  - Whitney forms
+  - cochains
+  - collapse
+preferred-citation:
+  type: article
+  title: "Discrete Poincaré and Bogovskiĭ operators on cochains and Whitney forms"
+  authors:
+    - family-names: "Guzmán"
+      given-names: "Johnny"
+    - family-names: "Hirani"
+      given-names: "Anil N."
+    - family-names: "Liu"
+      given-names: "Bingyan"
+    - family-names: "Potu"
+      given-names: "Pratyush"
+  year: 2026
+  url: "https://arxiv.org/abs/2603.29018"
+  identifiers:
+    - type: other
+      value: "arXiv:2603.29018"

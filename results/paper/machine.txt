@@ -1,0 +1,26 @@
+date: 2026-11-29T19:37:46
+command: run_all.py --out results\run
+platform: Windows-11-10.0.26300-SP0
+processor: Intel64 Family 6 Model 198 Stepping 2, GenuineIntel
+logical cores: 24
+memory: 31.4 GB
+threads (--threads): all cores
+python: 3.15.2
+numpy: 2.5.5
+scipy: 1.18.1
+numba: 0.68.1
+gmsh: 4.15.2
+matplotlib: 3.11.2
+pypardiso: 0.4.7
+numpy BLAS: scipy-openblas 0.3.34.237.2
+sparse direct solver for H: PARDISO (pypardiso)
+
+e1_identities.py: ok, 0.9 min
+e2_operator_norms.py: ok, 7.3 min
+e3_runtime.py: ok, 4.5 min
+e4_non_star_shaped.py: ok, 13.1 min
+e5_bogovskii.py: ok, 1.1 min
+e6_team7.py: ok, 2.9 min
+plot_meshes.py: ok, 0.0 min
+total: 29.8 min
+

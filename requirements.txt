@@ -1,3 +1,12 @@
-numpy>=1.24.0
-scipy>=1.10.0
-matplotlib>=3.7.0
+# Dependencies of the package and the experiments (the same as in pyproject.toml).
+numpy>=1.24
+scipy>=1.10
+numba>=0.58
+gmsh>=4.11
+meshio>=5.3
+matplotlib>=3.7
+pytest>=7.0
+# Optional, strongly recommended for the global solves on x86 machines (Intel MKL):
+# pypardiso>=0.4
+# Optional, only for the iterative solver for H (MINRES with AMG, --iterative in E3 and E6):
+# pyamg>=5.0

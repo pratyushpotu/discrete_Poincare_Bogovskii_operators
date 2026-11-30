@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Numba cache files
+*.nbi
+*.nbc
+
+# Output of the experiments (results/paper holds the data of the paper)
+results/*
+!results/paper/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
